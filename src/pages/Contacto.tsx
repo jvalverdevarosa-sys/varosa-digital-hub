@@ -132,7 +132,7 @@ const Contacto = () => {
                           <h3 className="font-semibold text-foreground mb-1">Horario</h3>
                           <p className="text-sm text-foreground/70">
                             Lunes a Viernes<br />
-                            8:00 AM - 5:00 PM
+                            8:00 AM - 5:30 PM
                           </p>
                         </div>
                       </div>
