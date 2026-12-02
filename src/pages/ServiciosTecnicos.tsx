@@ -75,8 +75,8 @@ const ServiciosTecnicos = () => {
   return (
     <div className="min-h-screen flex flex-col">
       <SEO
-        title="Servicios Técnicos"
-        description="Servicios técnicos VAROSA: instalación de dosificadores, auditorías y validaciones ATP, y capacitaciones para su operación en Costa Rica."
+        title="Instalación, auditorías ATP y capacitación en limpieza"
+        description="Instalamos dispensadores TORK y dosificadores, hacemos auditorías ATP y capacitamos a su personal en Costa Rica. Visitas técnicas sin costo."
         path="/servicios-tecnicos"
         keywords="instalación dispensadores Costa Rica, auditoría ATP higiene, capacitaciones limpieza industrial, servicio técnico TORK Diversey"
       />
