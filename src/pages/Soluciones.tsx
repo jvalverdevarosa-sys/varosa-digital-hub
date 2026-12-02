@@ -181,8 +181,8 @@ const Soluciones = () => {
   return (
     <div className="min-h-screen flex flex-col">
       <SEO
-        title="Soluciones por Industria"
-        description="Soluciones de limpieza, higiene y sanitización por industria: alimentaria, HORECA, lecherías y manufactura. Acompañamiento técnico VAROSA en Costa Rica."
+        title="Limpieza para plantas de alimentos, hoteles y fábricas"
+        description="Limpieza y desinfección para plantas de alimentos, hoteles, restaurantes y manufactura en Costa Rica: Diversey, TORK, auditorías ATP y capacitación."
         path="/soluciones"
         keywords="soluciones limpieza industria alimentaria Costa Rica, higiene HORECA hoteles restaurantes, manufactura limpieza industrial, lecherías CIP, Diversey TORK El Castor"
       />

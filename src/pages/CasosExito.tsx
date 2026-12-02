@@ -228,8 +228,8 @@ const CasosExito = () => {
   return (
     <div className="min-h-screen flex flex-col">
       <SEO
-        title="Casos de Éxito"
-        description="Casos de éxito de VAROSA en hotelería, industria alimentaria, lecherías y comercio. Empresas de Costa Rica que confían en nuestras soluciones de higiene."
+        title="Casos de éxito en hoteles, alimentos y lecherías"
+        description="Hotel El Establo, Selvatura Park, Ticofrut y más empresas de Costa Rica trabajan con VAROSA: dispensadores TORK, químicos Diversey y auditorías ATP."
         path="/casos-exito"
         keywords="clientes VAROSA Costa Rica, casos éxito limpieza industrial, testimoniales higiene HORECA, Mistico Park, Selvatura, Ticofrut, Hotel El Establo"
       />
