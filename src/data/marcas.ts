@@ -9,6 +9,7 @@
 // Gerencia. Nunca precios (regla de negocio #1).
 import logoTork from "@/assets/logos/marcas/tork.png";
 import logoDiversey from "@/assets/logos/marcas/diversey.png";
+import logo3m from "@/assets/logos/marcas/3m.png";
 
 export interface Marca {
   slug: string;
@@ -92,7 +93,7 @@ export const marcas: Marca[] = [
           "Escríbanos por WhatsApp al +506 8501-2040 o llámenos al 4002-9365. No publicamos precios porque dependen de los productos, las cantidades y la presentación. La compra mínima es de ₡50.000.",
       },
     ],
-    articulos: ["reducir-consumo-papel-tork", "tork-vs-genericos"],
+    articulos: ["reducir-consumo-papel-tork", "tork-vs-genericos", "productos-limpieza-hotel-restaurante"],
     enlaceTienda: "https://tienda.varosacr.com/categories/dispensadores/6074712000051707564",
     mensajeWhatsApp: "Hola, quiero cotizar productos TORK",
   },
@@ -154,6 +155,58 @@ export const marcas: Marca[] = [
     articulos: ["dilucion-quimicos-diversey", "dosificacion-quimicos-industria-alimentaria", "senasa-bpm-2026"],
     enlaceTienda: "https://tienda.varosacr.com/categories/limpieza-e-higiene/6074712000051708163",
     mensajeWhatsApp: "Hola, quiero cotizar productos Diversey",
+  },
+  {
+    slug: "3m",
+    nombre: "3M",
+    logo: logo3m,
+    seoTitle: "Distribuidor 3M en Costa Rica: fibras y esponjas Scotch-Brite",
+    seoDescription:
+      "VAROSA es distribuidor de fibras, esponjas y paños 3M (Scotch-Brite) para limpieza profesional en Costa Rica. Le ayudamos a elegir la fibra correcta para cada superficie y armamos kits por zona. Entrega propia en Zona Norte, Caribe, Guanacaste y GAM.",
+    keywords:
+      "distribuidor 3M Costa Rica, Scotch-Brite Costa Rica, fibras 3M, esponjas 3M, fibra verde 3M, fibra blanca 3M, paños de microfibra, 3M limpieza profesional, 3M San Carlos",
+    intro:
+      "VAROSA (Comercializadora VARO S.A.) distribuye la línea completa de fibras y esponjas 3M para limpieza profesional a empresas de toda Costa Rica desde Venecia de San Carlos. Cada color de fibra tiene un nivel de abrasión distinto: le ayudamos a escoger la correcta para cada superficie, para limpiar bien sin rayar equipos ni mesas de acero inoxidable.",
+    lineas: [
+      { titulo: "Fibra verde (Scotch-Brite 96)", detalle: "La más abrasiva de uso común: ollas, sartenes, parrillas y superficies que resisten rayado. No se usa en acero inoxidable, vidrio ni superficies pintadas." },
+      { titulo: "Fibra azul (Scotch-Brite 2000)", detalle: "Abrasión media para limpieza general: pisos, mesones de concreto y superficies cerámicas." },
+      { titulo: "Fibra blanca (Scotch-Brite 98)", detalle: "Baja abrasión para superficies delicadas: acero inoxidable, plásticos, resinas y superficies antiadherentes." },
+      { titulo: "Fibra marrón, esponjas y paños de microfibra", detalle: "Fibra de abrasión alta para pisos industriales y superficies rugosas (nunca en contacto con alimentos), además de esponjas y paños de microfibra." },
+    ],
+    servicios: [
+      "Asesoría para elegir la fibra correcta según el material y el tipo de suciedad.",
+      "Armado de kits por zona, para que el personal siempre tenga la fibra adecuada a la mano.",
+      "Capacitación del personal de limpieza y cocina.",
+      "Reposición programada con visitas de ruta.",
+    ],
+    sectores: [
+      { nombre: "Industria Alimentaria", detalle: "Fibras y esponjas por tipo de superficie y nivel de abrasión, para no dañar equipos de acero inoxidable en áreas de proceso." },
+      { nombre: "HORECA y Turismo", detalle: "Fibras, esponjas y paños de microfibra para cocinas, habitaciones y áreas comunes de hoteles y restaurantes." },
+    ],
+    preguntas: [
+      {
+        pregunta: "¿VAROSA distribuye 3M en Costa Rica?",
+        respuesta:
+          "Sí. VAROSA distribuye la línea de fibras, esponjas y paños 3M (Scotch-Brite) para limpieza profesional, para empresas de toda Costa Rica, en especial industria alimentaria, hoteles y restaurantes.",
+      },
+      {
+        pregunta: "¿Qué fibra 3M se usa en acero inoxidable?",
+        respuesta:
+          "La fibra blanca (Scotch-Brite 98), de baja abrasión. La fibra verde raya el acero inoxidable de forma permanente, así que no se recomienda en esas superficies.",
+      },
+      {
+        pregunta: "¿A qué zonas entregan productos 3M?",
+        respuesta: COBERTURA,
+      },
+      {
+        pregunta: "¿Cómo cotizo productos 3M?",
+        respuesta:
+          "Escríbanos por WhatsApp al +506 8501-2040 o llámenos al 4002-9365. No publicamos precios porque dependen de los productos, las cantidades y la presentación. La compra mínima es de ₡50.000.",
+      },
+    ],
+    articulos: ["fibras-esponjas-3m", "productos-limpieza-hotel-restaurante"],
+    enlaceTienda: "https://tienda.varosacr.com/categories/accesorios-de-limpieza/6074712000051707561",
+    mensajeWhatsApp: "Hola, quiero cotizar productos 3M",
   },
 ];
 
