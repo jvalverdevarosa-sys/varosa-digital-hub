@@ -67,6 +67,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://varosacr.com/marcas/3m</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://varosacr.com/blog/productos-limpieza-hotel-restaurante</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://varosacr.com/marcas/diversey</loc>
     <lastmod>2026-11-02</lastmod>
     <changefreq>monthly</changefreq>
