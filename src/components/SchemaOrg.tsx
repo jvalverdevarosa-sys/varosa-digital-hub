@@ -66,6 +66,7 @@ const SchemaOrg = () => {
       "https://www.facebook.com/varosacr",
       "https://www.instagram.com/varosacr",
       "https://www.linkedin.com/company/varosacr",
+      "https://www.google.com/maps?cid=11105787816940881942",
     ],
     brand: [
       { "@type": "Brand", name: "Diversey" },
@@ -124,6 +125,8 @@ const SchemaOrg = () => {
     telephone: "+506-4002-9365",
     email: "info@varosacr.com",
     priceRange: "$$",
+    // Ficha del Perfil de Empresa en Google (CID verificado en Maps, dic 2026).
+    hasMap: "https://www.google.com/maps?cid=11105787816940881942",
     address: {
       "@type": "PostalAddress",
       streetAddress: "75 sur del Templo Católico, Los Alpes",
